@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rakesh Imports & Exports</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f8;
+}
+header{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+nav{
+    background:#222;
+}
+nav a{
+    color:white;
+    padding:14px 16px;
+    display:inline-block;
+    text-decoration:none;
+}
+nav a:hover{
+    background:#003366;
+}
+section{
+    background:white;
+    margin:10px;
+    padding:15px;
+    border-radius:8px;
+}
+h2{
+    color:#003366;
+}
+.item{
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px solid #ddd;
+    padding:6px 0;
+}
+input, textarea, button{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+}
+button{
+    background:#003366;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+button:hover{
+    background:#001f4d;
+}
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+@media(max-width:600px){
+    nav a{display:block;text-align:center;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Rakesh Imports & Exports</h1>
+<p>🌍 All Products | Worldwide Trade | Trusted Service</p>
+</header>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#products">Products</a>
+<a href="#countries">Countries</a>
+<a href="#enquiry">Enquiry</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+<h2>📦 Our Services</h2>
+<p>✔ Import Services</p>
+<p>✔ Export Services</p>
+<p>✔ Customs Clearance</p>
+<p>✔ Logistics & Freight</p>
+<p>✔ Door-to-Door Delivery</p>
+</section>
+
+<section id="products">
+<h2>📦 Products We Import & Export</h2>
+
+<div class="item"><span>Civil & Construction Materials</span><span>Available</span></div>
+<div class="item"><span>Sand, Cement & Steel</span><span>Available</span></div>
+<div class="item"><span>Agricultural Products</span><span>Available</span></div>
+<div class="item"><span>Spices & Food Items</span><span>Available</span></div>
+<div class="item"><span>Electrical & Electronic Goods</span><span>Available</span></div>
+<div class="item"><span>Machinery & Equipment</span><span>Available</span></div>
+<div class="item"><span>Textiles & Garments</span><span>Available</span></div>
+<div class="item"><span>Raw Materials</span><span>Available</span></div>
+
+</section>
+
+<section id="countries">
+<h2>🌍 Countries We Deal With</h2>
+<p>🇮🇳 India</p>
+<p>🇦🇪 UAE</p>
+<p>🇸🇦 Saudi Arabia</p>
+<p>🇺🇸 USA</p>
+<p>🇬🇧 UK</p>
+<p>🇨🇳 China</p>
+<p>🇦🇺 Australia</p>
+<p>🌐 Other Countries</p>
+</section>
+
+<section id="enquiry">
+<h2>📨 Import / Export Enquiry</h2>
+<form onsubmit="send(); return false;">
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Mobile Number" required>
+<input type="text" placeholder="Product Name" required>
+<textarea placeholder="Import or Export details" required></textarea>
+<button type="submit">Send Enquiry</button>
+</form>
+</section>
+
+<section id="contact">
+<h2>📞 Contact Us</h2>
+<p>📍 Hanamkonda, Telangana, India</p>
+<p>📱 6302137262</p>
+<p>📦 Import & Export Support Available</p>
+</section>
+
+<footer>
+<p>© 2026 Rakesh Imports & Exports</p>
+</footer>
+
+<script>
+function send(){
+    alert("Your enquiry has been sent. We will contact you soon.");
+}
+</script>
+
+</body>
+</html>
